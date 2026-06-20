@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Meng Shan Tsai — Visual Design with a Focus on Pattern</title>
+<meta name="description" content="Meng Shan Tsai is a visual designer working with image, pattern, and visual systems. Based in Paris." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="assets/site.css" />
+</head>
+<body>
+
+<!-- NAV -->
+<header class="nav" data-screen-label="nav">
+  <a class="nav__brand" href="index.html">Meng Shan Tsai</a>
+  <nav class="nav__links">
+    <a href="work.html">Index</a>
+    <a href="about.html" class="hide-sm">About</a>
+    <a href="cv.html" class="hide-sm">CV</a>
+    <a href="about.html#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+
+  <!-- HERO -->
+  <section class="hero" data-screen-label="Home hero">
+    <div class="wrap hero__inner">
+      <p class="eyebrow reveal">Portfolio — Selected Works 2019 / 26</p>
+      <h1 class="display hero__name reveal" data-d="1">
+        Meng&nbsp;Shan<br><span class="hero__name-2">Tsai</span>
+      </h1>
+      <div class="hero__meta reveal" data-d="3">
+        <p class="lede hero__statement">Visual design with a focus on <em>pattern</em> — image, material, and the quiet translation of culture into form.</p>
+        <p class="mono hero__loc">Currently based in Paris</p>
+      </div>
+    </div>
+    <div class="hero__scroll mono reveal" data-d="4">
+      <span>Scroll</span>
+      <span class="hero__scroll-line" aria-hidden="true"></span>
+    </div>
+  </section>
+
+  <!-- STATEMENT -->
+  <section class="section statement" data-screen-label="Statement">
+    <div class="wrap">
+      <div class="grid cols-12 statement__grid">
+        <p class="eyebrow statement__k reveal">About the practice</p>
+        <div class="statement__body">
+          <p class="lede reveal" data-d="1">I am a visual designer working with image, pattern, and visual systems. My practice focuses on material sensitivity, visual restraint, and the translation of cultural narratives into form.</p>
+          <p class="spacer-s"></p>
+          <a class="link-u reveal" data-d="2" href="about.html">Read more <span class="arr">&rarr;</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <hr class="rule" />
+
+  <!-- WORK INDEX -->
+  <section class="section work" data-screen-label="Selected work index">
+    <div class="wrap">
+      <div class="work__head reveal">
+        <p class="eyebrow">Selected work — Seven projects</p>
+        <p class="mono work__count">(07)</p>
+      </div>
+
+      <div class="work__layout">
+        <ol class="work__list" id="workList">
+          <li class="work__row reveal" data-img="0">
+            <a href="work/liminar.html">
+              <span class="work__no mono">01</span>
+              <span class="work__title display">Liminar</span>
+              <span class="work__disc caption">Pattern&nbsp;/&nbsp;Branding</span>
+              <span class="work__year mono">2025</span>
+            </a>
+          </li>
+          <li class="work__row reveal" data-img="6">
+            <a href="work/bitget.html">
+              <span class="work__no mono">02</span>
+              <span class="work__title display">Bitget</span>
+              <span class="work__disc caption">Visual&nbsp;System</span>
+              <span class="work__year mono">2025</span>
+            </a>
+          </li>
+          <li class="work__row reveal" data-img="1">
+            <a href="work/orange-shift.html">
+              <span class="work__no mono">03</span>
+              <span class="work__title display">Orange Shift</span>
+              <span class="work__disc caption">Typography</span>
+              <span class="work__year mono">2024</span>
+            </a>
+          </li>
+          <li class="work__row reveal" data-img="2">
+            <a href="work/infinity-japan.html">
+              <span class="work__no mono">04</span>
+              <span class="work__title display">Infinity Japan</span>
+              <span class="work__disc caption">Branding</span>
+              <span class="work__year mono">2019</span>
+            </a>
+          </li>
+          <li class="work__row reveal" data-img="3">
+            <a href="work/magicpal.html">
+              <span class="work__no mono">05</span>
+              <span class="work__title display">MagicPal</span>
+              <span class="work__disc caption">App&nbsp;UI&nbsp;/&nbsp;Visual</span>
+              <span class="work__year mono">2025</span>
+            </a>
+          </li>
+          <li class="work__row reveal" data-img="4">
+            <a href="work/klimt.html">
+              <span class="work__no mono">06</span>
+              <span class="work__title display">Klimt with his Golden Woman</span>
+              <span class="work__disc caption">Fashion&nbsp;/&nbsp;Visual</span>
+              <span class="work__year mono">2024</span>
+            </a>
+          </li>
+          <li class="work__row reveal" data-img="5">
+            <a href="work/another-world.html">
+              <span class="work__no mono">07</span>
+              <span class="work__title display">Or did it all happen in another world?</span>
+              <span class="work__disc caption">Fashion&nbsp;/&nbsp;Visual</span>
+              <span class="work__year mono">2025</span>
+            </a>
+          </li>
+        </ol>
+
+        <!-- hover preview (desktop) -->
+        <div class="work__preview" aria-hidden="true">
+          <div class="work__preview-stack" id="previewStack">
+            <div class="work__pv work__pv--img" data-pv="0">
+              <img src="images/liminar-scarf.png?v=4" alt="Liminar — silk scarf held against the sky, full watercolour pattern" loading="lazy" />
+            </div>
+            <div class="work__pv work__pv--img" data-pv="1">
+              <img src="images/orange-shift-poster.png?v=4" alt="Orange Shift — Orange is People Power festival poster" loading="lazy" />
+            </div>
+            <div class="work__pv work__pv--img" data-pv="2">
+              <img src="images/infinity-japan.png?v=3" alt="Infinity Japan — exhibition identity" loading="lazy" />
+            </div>
+            <div class="work__pv work__pv--img" data-pv="3">
+              <img src="images/magicpal.png?v=3" alt="MagicPal — robotic cat companion and app" loading="lazy" />
+            </div>
+            <div class="work__pv work__pv--img" data-pv="4">
+              <img src="images/klimt.png?v=3" alt="Klimt with his Golden Woman — fashion editorial" loading="lazy" />
+            </div>
+            <div class="work__pv work__pv--img" data-pv="5">
+              <img src="images/another-world.png?v=3" alt="Or did it all happen in another world? — fashion editorial" loading="lazy" />
+            </div>
+            <div class="work__pv work__pv--img" data-pv="6">
+              <img src="images/bitget-cover.png" alt="Bitget — branding and visual design cover, metal discs on black" loading="lazy" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <hr class="rule" />
+
+  <!-- FEATURED SPREAD -->
+  <section class="featured" data-screen-label="Featured project">
+    <div class="wrap">
+      <p class="eyebrow featured__k reveal">Project 01 — In focus</p>
+    </div>
+    <div class="featured__media uncover">
+      <div class="parallax-inner" data-parallax="0.08">
+        <div class="ph ph--ultra ph--accent" style="--accent:#9fb3ab;">
+          <img src="images/in-focus-scarf.png" alt="In focus — Liminar silk scarf, full flat artwork" loading="lazy" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;" />
+        </div>
+      </div>
+    </div>
+    <div class="wrap featured__foot">
+      <div class="featured__txt">
+        <h2 class="display featured__title reveal">Liminar</h2>
+        <p class="lede featured__lede reveal" data-d="1">Water as both surface and emotional metaphor — <em>“the highest virtue is like water.”</em> A scarf, a brand, and a meditation on balance, calm and coexistence.</p>
+      </div>
+      <a class="link-u featured__cta reveal" data-d="2" href="work/liminar.html">View project <span class="arr">&rarr;</span></a>
+    </div>
+  </section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="foot" id="contact" data-screen-label="Footer">
+  <div class="wrap">
+    <div class="foot__top">
+      <div class="foot__cta">
+        <span class="eyebrow" style="display:block;margin-bottom:22px;">Get in touch</span>
+        <a href="mailto:mengshan.tsai124@gmail.com">Let&rsquo;s make<br>something quiet.</a>
+      </div>
+      <div class="foot__col">
+        <h4>Index</h4>
+        <ul>
+          <li><a href="work.html">Selected work</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="cv.html">CV / Résumé</a></li>
+          <li><a href="about.html#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="foot__col">
+        <h4>Elsewhere</h4>
+        <ul>
+          <li><a href="mailto:mengshan.tsai124@gmail.com">Email</a></li>
+          <li><a href="#" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="#" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a href="#" target="_blank" rel="noopener">Behance</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot__base">
+      <p class="mono">Meng Shan Tsai &copy; <span data-year>2026</span></p>
+      <p class="mono">Visual design with a focus on pattern</p>
+      <p class="mono">Paris, FR</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+/* home: work-list hover preview */
+(function () {
+  var rows = document.querySelectorAll('.work__row');
+  var pvs = document.querySelectorAll('.work__pv');
+  if (!rows.length || !pvs.length) return;
+  function activate(i) {
+    pvs.forEach(function (p) { p.classList.toggle('is-on', +p.getAttribute('data-pv') === i); });
+  }
+  activate(0);
+  rows.forEach(function (row) {
+    row.addEventListener('mouseenter', function () { activate(+row.getAttribute('data-img')); });
+  });
+}());
+</script>
+<script src="assets/site.js"></script>
+</body>
+</html>

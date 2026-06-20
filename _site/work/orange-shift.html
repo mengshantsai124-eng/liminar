@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Orange Shift — Meng Shan Tsai</title>
+<meta name="description" content="Orange Shift — a typographic system for Roskilde Festival, aligned with environmental sustainability. By Meng Shan Tsai." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="../assets/site.css" />
+<style>
+  /* ── Custom display faces ──────────────────────────── */
+  @font-face {
+    font-family: 'Openfield Stacy';
+    src: url('../assets/fonts/Openfield-StacyFont.otf') format('opentype');
+    font-weight: normal; font-style: normal; font-display: swap;
+  }
+  @font-face {
+    font-family: 'Openfield Thibault';
+    src: url('../assets/fonts/Openfield-ThibaultFont.otf') format('opentype');
+    font-weight: normal; font-style: normal; font-display: swap;
+  }
+  /* ── Type specimen marquee ─────────────────────────── */
+  .specimen-marquee { margin-top: clamp(28px, 4vw, 52px); display: grid; gap: clamp(6px, 1vw, 16px); }
+  .marquee {
+    overflow: hidden; width: 100%;
+    -webkit-mask-image: linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent);
+            mask-image: linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent);
+  }
+  .marquee__track {
+    display: inline-flex; flex-wrap: nowrap; white-space: nowrap; will-change: transform;
+    animation: marquee-l 28s linear infinite;
+  }
+  .marquee--rev .marquee__track { animation-name: marquee-r; animation-duration: 34s; }
+  .marquee:hover .marquee__track { animation-play-state: paused; }
+  .marquee__set { display: inline-flex; align-items: baseline; }
+  .marquee__glyphs {
+    padding-right: 0.18em; line-height: 1; text-transform: uppercase;
+    font-size: clamp(84px, 19.5vw, 252px);
+  }
+  /* Cut 01 — Stacy */
+  .marquee__glyphs--a { font-family: 'Openfield Stacy', var(--sans); font-weight: normal; letter-spacing: 0.02em; }
+  /* Cut 02 — Thibault */
+  .marquee__glyphs--b { font-family: 'Openfield Thibault', var(--sans); font-weight: normal; font-style: normal; letter-spacing: 0.02em; }
+  .marquee__tag {
+    align-self: flex-start; margin: 0.5em 0.9em 0 0; flex: none;
+    font-family: var(--sans); font-size: 11px; font-weight: 400; letter-spacing: 0.18em;
+    text-transform: uppercase; color: rgba(255,255,255,0.65); writing-mode: initial;
+  }
+  @keyframes marquee-l { from { transform: translateX(0); }    to { transform: translateX(-50%); } }
+  @keyframes marquee-r { from { transform: translateX(-50%); } to { transform: translateX(0); } }
+  @media (prefers-reduced-motion: reduce) {
+    .marquee__track { animation: none; }
+    .marquee { -webkit-mask-image: none; mask-image: none; }
+    .marquee__track { white-space: normal; flex-wrap: wrap; }
+    .marquee__set:nth-child(n+2) { display: none; }
+  }
+
+  /* ── Construction carousel ─────────────────────────── */
+  .os-carousel__viewport { position: relative; overflow: hidden; }
+  .os-carousel__slide {
+    position: absolute; inset: 0; opacity: 0;
+    transform: translateY(40px);
+    transition: opacity 900ms var(--ease, cubic-bezier(.4,0,.2,1)),
+                transform 900ms var(--ease, cubic-bezier(.4,0,.2,1));
+    pointer-events: none;
+  }
+  .os-carousel__slide:first-child { position: relative; }
+  .os-carousel__slide.is-active { opacity: 1; transform: translateY(0); pointer-events: auto; }
+  .os-carousel__slide .ph { background: transparent; }
+  /* Lockups carousel: match letterbox to the artwork's orange */
+  .proj-body .os-carousel__viewport { background: #ff5a00; }
+  .os-carousel__foot {
+    display: flex; align-items: baseline; justify-content: space-between;
+    gap: 24px; margin-top: 18px;
+  }
+  .os-carousel__cap {
+    font-family: var(--sans); font-size: 13px; letter-spacing: 0.04em;
+    color: var(--ink-2); display: flex; gap: 1.2em; align-items: baseline;
+  }
+  .os-carousel__cap span { font-family: var(--mono, monospace); color: var(--muted); font-size: 11px; }
+  .os-carousel__dots { display: flex; gap: 10px; }
+  .os-carousel__dot {
+    width: 9px; height: 9px; border-radius: 50%; padding: 0; cursor: pointer;
+    border: 1px solid color-mix(in oklab, var(--ink) 40%, transparent);
+    background: transparent; transition: background 300ms, border-color 300ms;
+  }
+  .os-carousel__dot.is-active { background: var(--accent); border-color: var(--accent); }
+  @media (prefers-reduced-motion: reduce) {
+    .os-carousel__slide { transition: none; transform: none; }
+  }
+</style>
+</head>
+<body style="--accent:#ff5a00; --paper:#16140f; --paper-2:#1f1c16; --ink:#ece7dd; --ink-2:#b7b0a4; --muted:#7d766a; --line:color-mix(in oklab,var(--ink) 16%,transparent); --line-2:color-mix(in oklab,var(--ink) 9%,transparent);">
+
+<header class="nav" data-screen-label="nav">
+  <a class="nav__brand" href="../index.html">Meng Shan Tsai</a>
+  <nav class="nav__links">
+    <a href="../work.html">Index</a>
+    <a href="../about.html" class="hide-sm">About</a>
+    <a href="../cv.html" class="hide-sm">CV</a>
+    <a href="../about.html#contact">Contact</a>
+  </nav>
+</header>
+
+<main class="proj" data-screen-label="Orange Shift detail">
+
+  <section class="wrap proj-head">
+    <div class="proj-head__top">
+      <p class="eyebrow reveal">Project 03</p>
+      <p class="eyebrow reveal" style="color:var(--muted);">Typography Design</p>
+    </div>
+    <h1 class="proj-title display reveal" data-d="1">Orange Shift</h1>
+    <div class="proj-head__grid">
+      <p class="lede proj-intro reveal" data-d="2">A typographic system for Roskilde Festival — a display face that bends, blurs and shifts, aligned with the festival&rsquo;s environmental mission.</p>
+      <div class="proj-meta reveal" data-d="3">
+        <div class="proj-meta__row"><span class="proj-meta__k">Discipline</span><span class="proj-meta__v">Type Design, Visual Identity</span></div>
+        <div class="proj-meta__row"><span class="proj-meta__k">Client</span><span class="proj-meta__v">Roskilde Festival (concept)</span></div>
+        <div class="proj-meta__row"><span class="proj-meta__k">Year</span><span class="proj-meta__v">2024</span></div>
+        <div class="proj-meta__row"><span class="proj-meta__k">Deliverables</span><span class="proj-meta__v">Display typeface, poster system, identity</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="proj-hero uncover" data-screen-label="hero">
+    <div class="parallax-inner" data-parallax="0.06">
+      <div class="ph ph--ultra ph--accent">
+        <img src="../images/orange-shift-hero.png" alt="Orange Shift — festival main stage at dusk, flags &amp; crowd" loading="lazy" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;" />
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap proj-body">
+    <div class="proj-text proj-text--offset">
+      <p class="eyebrow reveal">The system</p>
+      <div class="reveal" data-d="1">
+        <h3 style="margin-bottom:0.6em;">A typeface that shifts — like a crowd, like weather, like change.</h3>
+        <p>Orange Shift began with a single idea: a letterform that never quite settles. Built on a strict modular grid, each glyph is then distorted, smeared and re-shifted, so the alphabet reads as a system in motion rather than a fixed set of shapes.</p>
+        <p>The face anchors a full festival identity — posters, schedules and wayfinding — and carries Roskilde&rsquo;s sustainability message in its very logic: nothing is fixed, everything can change.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ORANGE SPECIMEN -->
+  <section class="panel panel--ink" data-screen-label="specimen">
+    <div class="wrap">
+      <p class="eyebrow reveal" style="margin-bottom:clamp(24px,3vw,40px);">Display face — Shift · two cuts</p>
+    </div>
+    <div class="specimen-marquee reveal" data-d="1">
+      <div class="marquee">
+        <div class="marquee__track">
+          <span class="marquee__set"><span class="marquee__tag">Cut 01 — Organic Font</span><span class="marquee__glyphs marquee__glyphs--a">ABCDEFGHIJKLMNOPQRSTUVWXYZ.</span></span>
+          <span class="marquee__set" aria-hidden="true"><span class="marquee__tag">Cut 01 — Organic Font</span><span class="marquee__glyphs marquee__glyphs--a">ABCDEFGHIJKLMNOPQRSTUVWXYZ.</span></span>
+        </div>
+      </div>
+      <div class="marquee marquee--rev">
+        <div class="marquee__track">
+          <span class="marquee__set"><span class="marquee__tag">Cut 02 — Classic Font</span><span class="marquee__glyphs marquee__glyphs--b">ABCDEFGHIJKLMNOPQRSTUVWXYZ.</span></span>
+          <span class="marquee__set" aria-hidden="true"><span class="marquee__tag">Cut 02 — Classic Font</span><span class="marquee__glyphs marquee__glyphs--b">ABCDEFGHIJKLMNOPQRSTUVWXYZ.</span></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONSTRUCTION -->
+  <section class="panel panel--dark" data-screen-label="construction" style="background:#0a0a0a;">
+    <div class="wrap">
+      <div class="os-carousel reveal" data-os-carousel>
+        <div class="os-carousel__viewport">
+          <div class="os-carousel__slide is-active" data-os-slide data-os-caption="Reference &amp; construction — organic / A<span>05</span>">
+            <div class="ph ph--ultra" style="background:#0a0a0a;background-image:none;"><img src="../images/orange-shift-construct-1.png" alt="Orange Shift — organic reference and letterform A on construction grid" loading="lazy" style="position:absolute;inset:0;width:100%;height:100%;object-fit:contain;" /></div>
+          </div>
+          <div class="os-carousel__slide" data-os-slide data-os-caption="Reference &amp; construction — classic / K<span>06</span>">
+            <div class="ph ph--ultra" style="background:#0a0a0a;background-image:none;"><img src="../images/orange-shift-construct-2.png" alt="Orange Shift — classic reference and letterform K on construction grid" loading="lazy" style="position:absolute;inset:0;width:100%;height:100%;object-fit:contain;" /></div>
+          </div>
+        </div>
+        <div class="os-carousel__foot">
+          <figcaption class="os-carousel__cap" data-os-cap>Reference &amp; construction — organic / A<span>05</span></figcaption>
+          <div class="os-carousel__dots" role="tablist" aria-label="Construction slides">
+            <button type="button" class="os-carousel__dot is-active" data-os-dot aria-label="Slide 1"></button>
+            <button type="button" class="os-carousel__dot" data-os-dot aria-label="Slide 2"></button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap proj-quote" data-screen-label="quote">
+    <p class="reveal">Orange is<br>people power.</p>
+    <cite class="eyebrow reveal" data-d="1">Orange · Roskilde</cite>
+  </section>
+
+  <!-- POSTERS -->
+  <section class="wrap proj-section">
+    <div class="figrow figrow--3">
+      <figure class="figure reveal">
+        <div class="uncover figframe figframe--portrait"><img src="../images/orange-shift-poster-1.png" alt="Orange Shift — Orange is People Power festival poster" loading="lazy" /></div>
+        <figcaption>Line-up<span>07</span></figcaption>
+      </figure>
+      <figure class="figure reveal" data-d="1">
+        <div class="uncover figframe figframe--portrait"><img src="../images/orange-shift-poster-2.png" alt="Orange Shift — orange &amp; green dot collage, festival crowd" loading="lazy" /></div>
+        <figcaption>People power<span>08</span></figcaption>
+      </figure>
+      <figure class="figure reveal" data-d="2">
+        <div class="uncover figframe figframe--portrait"><img src="../images/orange-shift-poster-3.png" alt="Orange Shift — raised hand with festival wristbands, bunting" loading="lazy" /></div>
+        <figcaption>Details<span>09</span></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- LOCKUPS -->
+  <section class="proj-body">
+    <div class="wrap">
+    <div class="proj-text">
+      <div class="reveal">
+        <p class="eyebrow" style="margin-bottom:18px;">Lockups</p>
+        <h3>One mark, four moods.</h3>
+      </div>
+      <div class="reveal" data-d="1">
+        <p>The &ldquo;Orange Roskilde&rdquo; lockup flexes across black, orange, mono and photographic backgrounds — proof that an identity can stay recognisable while constantly shifting context.</p>
+      </div>
+    </div>
+    </div>
+    <div class="spacer-m"></div>
+    <div class="os-carousel reveal" data-os-carousel>
+      <div class="os-carousel__viewport">
+        <div class="os-carousel__slide is-active" data-os-slide data-os-caption="Lockup — display face / A<span>10</span>">
+          <div class="ph ph--ultra"><img src="../images/orange-shift-lockup-1.png" alt="Orange Shift — full alphabet display face with letterform A overlay, orange" loading="lazy" style="position:absolute;inset:0;width:100%;height:100%;object-fit:contain;" /></div>
+        </div>
+        <div class="os-carousel__slide" data-os-slide data-os-caption="Lockup — slab face / K<span>11</span>">
+          <div class="ph ph--ultra"><img src="../images/orange-shift-lockup-2.png" alt="Orange Shift — full alphabet slab face with letterform K overlay, orange" loading="lazy" style="position:absolute;inset:0;width:100%;height:100%;object-fit:contain;" /></div>
+        </div>
+      </div>
+      <div class="wrap">
+      <div class="os-carousel__foot">
+        <figcaption class="os-carousel__cap" data-os-cap>Lockup — display face / A<span>10</span></figcaption>
+        <div class="os-carousel__dots" role="tablist" aria-label="Lockup slides">
+          <button type="button" class="os-carousel__dot is-active" data-os-dot aria-label="Slide 1"></button>
+          <button type="button" class="os-carousel__dot" data-os-dot aria-label="Slide 2"></button>
+        </div>
+      </div>
+      </div>
+    </div>
+  </section>
+
+  <nav class="wrap proj-next" data-screen-label="next">
+    <a href="infinity-japan.html">
+      <p class="eyebrow proj-next__k reveal">Next project — 04</p>
+      <div class="proj-next__row reveal" data-d="1">
+        <span class="proj-next__title">Infinity Japan</span>
+        <span class="proj-next__arrow">&rarr;</span>
+      </div>
+    </a>
+  </nav>
+
+</main>
+
+<footer class="foot" data-screen-label="Footer">
+  <div class="wrap">
+    <div class="foot__top">
+      <div class="foot__cta">
+        <span class="eyebrow" style="display:block;margin-bottom:22px;">Get in touch</span>
+        <a href="mailto:mengshan.tsai124@gmail.com">Let&rsquo;s make<br>something quiet.</a>
+      </div>
+      <div class="foot__col">
+        <h4>Index</h4>
+        <ul>
+          <li><a href="../work.html">Selected work</a></li>
+          <li><a href="../about.html">About</a></li>
+          <li><a href="../cv.html">CV / Résumé</a></li>
+          <li><a href="../about.html#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="foot__col">
+        <h4>Elsewhere</h4>
+        <ul>
+          <li><a href="mailto:mengshan.tsai124@gmail.com">Email</a></li>
+          <li><a href="#" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="https://www.linkedin.com/in/stacytsai124/" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a href="#" target="_blank" rel="noopener">Behance</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot__base">
+      <p class="mono">Meng Shan Tsai &copy; <span data-year>2026</span></p>
+      <p class="mono">Visual design with a focus on pattern</p>
+      <p class="mono">Paris, FR</p>
+    </div>
+  </div>
+</footer>
+
+<script src="../assets/site.js"></script>
+<script>
+(function () {
+  var roots = [].slice.call(document.querySelectorAll('[data-os-carousel]'));
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  roots.forEach(function (root) {
+    var slides = [].slice.call(root.querySelectorAll('[data-os-slide]'));
+    var dots = [].slice.call(root.querySelectorAll('[data-os-dot]'));
+    var cap = root.querySelector('[data-os-cap]');
+    var caps = slides.map(function (s) { return s.getAttribute('data-os-caption') || ''; });
+    var i = 0, timer = null, DUR = 4200;
+    function go(n) {
+      i = (n + slides.length) % slides.length;
+      slides.forEach(function (s, k) { s.classList.toggle('is-active', k === i); });
+      dots.forEach(function (d, k) { d.classList.toggle('is-active', k === i); });
+      if (cap && caps[i]) cap.innerHTML = caps[i];
+    }
+    function start() { stop(); timer = setInterval(function () { go(i + 1); }, DUR); }
+    function stop() { if (timer) { clearInterval(timer); timer = null; } }
+    dots.forEach(function (d, k) {
+      d.addEventListener('click', function () { go(k); start(); });
+    });
+    root.addEventListener('mouseenter', stop);
+    root.addEventListener('mouseleave', start);
+    if (!reduce) start();
+  });
+})();
+</script>
+</body>
+</html>

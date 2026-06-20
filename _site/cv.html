@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>CV — Meng Shan Tsai</title>
+<meta name="description" content="Curriculum vitae — Meng Shan Tsai, visual designer." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="assets/site.css" />
+<style>
+  .cv { padding-top: var(--nav-h); }
+  .cv-sheet {
+    max-width: 980px; margin-inline: auto;
+    padding-block: clamp(40px, 7vw, 96px);
+  }
+  .cv-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 24px; flex-wrap: wrap; }
+  .cv-name { font-family: var(--serif); font-weight: 300; font-size: clamp(40px, 7vw, 88px); line-height: 0.98; margin: 0; }
+  .cv-role { margin-top: 12px; }
+  .cv-actions { display: flex; gap: 12px; }
+  .cv-grid { display: grid; grid-template-columns: 1fr; gap: clamp(32px, 5vw, 56px); margin-top: clamp(40px, 6vw, 72px); }
+  @media (min-width: 760px) { .cv-grid { grid-template-columns: 0.62fr 1.38fr; gap: clamp(40px, 6vw, 80px); } }
+  .cv-block + .cv-block { margin-top: clamp(28px, 4vw, 44px); }
+  .cv-h { font-family: var(--sans); font-weight: 400; font-size: 11px; letter-spacing: 0.18em; text-transform: uppercase; color: var(--muted); margin: 0 0 16px; padding-bottom: 10px; border-bottom: 1px solid var(--line); }
+  .cv-side p, .cv-side li { font-size: 13.5px; line-height: 1.6; color: var(--ink-2); }
+  .cv-side ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+  .cv-side .muted { color: var(--muted); }
+  .cv-item { display: grid; grid-template-columns: 1fr; gap: 4px; padding: 16px 0; border-bottom: 1px solid var(--line-2); }
+  .cv-item:first-of-type { padding-top: 0; }
+  .cv-item__head { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; }
+  .cv-item__title { font-family: var(--serif); font-size: clamp(18px, 2.2vw, 24px); font-weight: 400; }
+  .cv-item__year { font-family: var(--sans); font-size: 11px; letter-spacing: 0.1em; color: var(--muted); white-space: nowrap; }
+  .cv-item__sub { font-family: var(--sans); font-size: 12px; color: var(--muted); letter-spacing: 0.02em; }
+  .cv-item__desc { font-size: 13.5px; color: var(--ink-2); line-height: 1.55; margin-top: 4px; max-width: 60ch; }
+  .cv-lede { font-family: var(--serif); font-size: clamp(17px, 2vw, 21px); line-height: 1.5; color: var(--ink); max-width: 52ch; }
+  @media print {
+    @page { margin: 14mm; }
+    html, body { background: #fff !important; }
+    .cv { padding-top: 0; }
+    .cv-sheet { padding-block: 0; max-width: none; }
+    .cv-actions, .nav, .foot { display: none !important; }
+    .cv-item { break-inside: avoid; }
+  }
+</style>
+</head>
+<body data-theme-lock="paper">
+
+<header class="nav" data-screen-label="nav">
+  <a class="nav__brand" href="index.html">Meng Shan Tsai</a>
+  <nav class="nav__links">
+    <a href="work.html">Index</a>
+    <a href="about.html" class="hide-sm">About</a>
+    <a href="cv.html" aria-current="page" class="hide-sm">CV</a>
+    <a href="about.html#contact">Contact</a>
+  </nav>
+</header>
+
+<main class="cv" data-screen-label="CV page">
+  <div class="wrap cv-sheet">
+
+    <div class="cv-top reveal">
+      <div>
+        <h1 class="cv-name">Meng Shan Tsai</h1>
+        <p class="cv-role eyebrow">Visual / Interaction Designer — Paris · Open to full-time roles</p>
+      </div>
+      <div class="cv-actions">
+        <a class="btn" href="assets/MengShan-TSAI-CV.pdf" download="MengShan-TSAI-CV.pdf">Download / Print</a>
+      </div>
+    </div>
+
+    <div class="cv-grid">
+      <!-- SIDE -->
+      <aside class="cv-side">
+        <div class="cv-block reveal">
+          <h2 class="cv-h">Contact</h2>
+          <ul>
+            <li><a class="link-u" style="border:0;padding:0;" href="mailto:mengshan.tsai124@gmail.com">mengshan.tsai124@gmail.com</a></li>
+            <li><a class="link-u" style="border:0;padding:0;" href="tel:+33698356658">+33 6 98 35 66 58</a></li>
+            <li><a class="link-u" style="border:0;padding:0;" href="https://www.linkedin.com/in/stacytsai124/" target="_blank" rel="noopener">linkedin.com/in/stacytsai124</a></li>
+            <li class="muted">Paris, France</li>
+            <li class="muted">Open to full-time roles</li>
+          </ul>
+        </div>
+        <div class="cv-block reveal" data-d="1">
+          <h2 class="cv-h">Core Skills</h2>
+          <ul>
+            <li>Visual Design</li>
+            <li>Branding Design</li>
+            <li>Design Systems</li>
+            <li>UI Design</li>
+            <li>Interaction Design</li>
+            <li>Prototyping</li>
+          </ul>
+        </div>
+        <div class="cv-block reveal" data-d="2">
+          <h2 class="cv-h">Tools</h2>
+          <ul>
+            <li>Figma</li>
+            <li>Adobe CC — Ai · Ps · Id</li>
+            <li>After Effects</li>
+            <li>Cinema 4D</li>
+          </ul>
+        </div>
+        <div class="cv-block reveal" data-d="3">
+          <h2 class="cv-h">Languages</h2>
+          <ul>
+            <li>Mandarin — Native</li>
+            <li>English — Fluent</li>
+            <li>Français — A2</li>
+          </ul>
+        </div>
+        <div class="cv-block reveal" data-d="4">
+          <h2 class="cv-h">Other</h2>
+          <ul>
+            <li>Volunteer experience<span class="muted">New Zealand, 2016</span></li>
+          </ul>
+        </div>
+      </aside>
+
+      <!-- MAIN -->
+      <div class="cv-main">
+        <div class="cv-block reveal">
+          <h2 class="cv-h">Profile</h2>
+          <p class="cv-lede">Visual / Interaction Designer with 7+ years of experience shaping visual systems and brand expressions across digital and physical contexts — focused on visual clarity, spatial composition, and refined execution.</p>
+        </div>
+
+        <div class="cv-block reveal" data-d="1">
+          <h2 class="cv-h">Experience</h2>
+          <div class="cv-item">
+            <div class="cv-item__head"><span class="cv-item__title">Bitget — Designer</span><span class="cv-item__year">Nov 2022 – Present</span></div>
+            <span class="cv-item__sub">Remote (Singapore)</span>
+            <p class="cv-item__desc">Platform visual design across web &amp; app and social banners; festival key visuals and their extensions; regional localized design. Built and maintained visual &amp; UI standards as a design system across web, app and social media.</p>
+          </div>
+          <div class="cv-item">
+            <div class="cv-item__head"><span class="cv-item__title">Beijing MagicPal, LLC. — Interaction / Product Designer</span><span class="cv-item__year">Aug 2020 – Nov 2022</span></div>
+            <span class="cv-item__sub">Beijing, China</span>
+            <p class="cv-item__desc">HCI and robot-action design for a robot-cat companion (states, feedback, expressive behavior); app visual style and product packaging; product promotion video.</p>
+          </div>
+          <div class="cv-item">
+            <div class="cv-item__head"><span class="cv-item__title">TCCIA — Visual Designer</span><span class="cv-item__year">Sep 2018 – Jul 2020</span></div>
+            <span class="cv-item__sub">Taipei, Taiwan</span>
+            <p class="cv-item__desc">Web UI, VI system and filter design; graphic design for the association&rsquo;s annual journals and catalogues; promotional video for exhibitions.</p>
+          </div>
+          <div class="cv-item">
+            <div class="cv-item__head"><span class="cv-item__title">JASON WU — Textile Design Intern</span><span class="cv-item__year">Feb 2018 – May 2018</span></div>
+            <span class="cv-item__sub">New York, USA</span>
+            <p class="cv-item__desc">Pattern design — drawing pattern sketches in Adobe Ps &amp; Ai; sample making — selecting fabrics and weaving them into samples.</p>
+          </div>
+        </div>
+
+        <div class="cv-block reveal" data-d="2">
+          <h2 class="cv-h">Education</h2>
+          <div class="cv-item">
+            <div class="cv-item__head"><span class="cv-item__title">ECV Paris — Master in Design</span><span class="cv-item__year">Sep 2025 – Jun 2027</span></div>
+            <span class="cv-item__sub">Paris, France · International Master — Graphic Design (Art Direction)</span>
+          </div>
+          <div class="cv-item">
+            <div class="cv-item__head"><span class="cv-item__title">ShihChien University — B.A. in Design</span><span class="cv-item__year">Sep 2014 – Jun 2018</span></div>
+            <span class="cv-item__sub">Taipei, Taiwan · Fashion Design</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer class="foot" data-screen-label="Footer">
+  <div class="wrap">
+    <div class="foot__base" style="margin-top:0;">
+      <p class="mono">Meng Shan Tsai &copy; <span data-year>2026</span></p>
+      <p class="mono"><a href="index.html">Back to portfolio</a></p>
+      <p class="mono">Paris, FR</p>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/site.js"></script>
+</body>
+</html>
